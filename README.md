@@ -37,3 +37,6 @@ Plaintext
 │ └── dashboard.py # Streamlit BI interface
 ├── requirements.txt # Project dependencies
 └── README.md # Documentation
+
+
+https://book-market-intelligence-itflgj2fcbqmqyyrnzudxo.streamlit.app/
